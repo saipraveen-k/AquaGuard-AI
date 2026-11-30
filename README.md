@@ -1,5 +1,7 @@
 # AquaGuard AI
 
+![Demo](docs/demo.gif)
+
 AquaGuard AI is a flood, ocean and maritime emergency intelligence system built for Imagine Cup 2026. It combines three things in one dashboard:
 
 - flood risk prediction
