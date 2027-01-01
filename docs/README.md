@@ -30,7 +30,7 @@ AquaGuard AI is a **comprehensive emergency intelligence system** that predicts 
 ## 🚀 QUICK START GUIDE
 
 ### Prerequisites
-- Python 3.8+ installed
+- Python 3.11 installed
 - Microsoft Azure account (free tier works)
 - **Azure OpenAI resource** (optional, for AI-powered features)
 - Power BI Desktop (free version available)
@@ -484,7 +484,7 @@ locations table (shared key)
 ## 📋 TECHNICAL SPECIFICATIONS
 
 ### System Requirements
-- **Development**: Python 3.8+, 8GB RAM, 2GHz CPU
+- **Development**: Python 3.11, 8GB RAM, 2GHz CPU
 - **Production**: Azure App Service Plan (Basic tier sufficient)
 - **Dashboard**: Power BI Desktop (Free), Power BI Pro for sharing
 
