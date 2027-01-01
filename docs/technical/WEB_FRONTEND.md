@@ -50,7 +50,7 @@ I've added a **Microsoft-preferred web frontend** using Azure App Service with *
 ## 🛠️ **Microsoft Technology Stack**
 
 ### **☁️ Azure Services Used**
-- **Azure App Service**: Web hosting (Linux, Python 3.9)
+- **Azure App Service**: Web hosting (Linux, Python 3.11)
 - **Azure Maps**: Geographic visualization (API ready)
 - **Azure Application Insights**: Monitoring and logging
 - **Azure DevOps**: Deployment pipeline

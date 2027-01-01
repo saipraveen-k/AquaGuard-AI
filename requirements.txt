@@ -3,37 +3,35 @@ numpy==1.24.3
 pandas==2.0.3
 scikit-learn==1.3.0
 joblib==1.3.2
-requests==2.31.0
+requests==2.34.2
 matplotlib==3.7.2
 seaborn==0.12.2
 plotly==5.15.0
-Pillow==10.0.0
-opencv-python==4.8.0.76
+Pillow==13.0.0
+opencv-python==4.8.1.78
 
 # Azure SDK (compatible versions)
-azure-ai-ml==1.6.0
 azure-cognitiveservices-vision-computervision==0.9.0
 azure-maps-search==2.0.0b2
 azure-eventhub==5.11.3
-azure-iot-device==2.12.0
 azure-storage-blob==12.17.0
 openai==0.28.1
 
 # Web Application (Microsoft Stack)
-flask==2.3.3
-flask-cors==4.0.0
-gunicorn==21.2.0
-werkzeug==2.3.7
+flask==3.1.3
+flask-cors==6.1.0
+gunicorn==23.0.0
+werkzeug==3.1.9
 
 # Data processing and simulation
 faker==19.3.0
-geopy==2.3.0
+geopy==2.5.0
 haversine==2.8.0
 
 # Utilities
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 pyyaml==6.0.1
-tqdm==4.66.1
+tqdm==4.66.3
 
 # Azure Web App dependencies
 msrest==0.7.1
